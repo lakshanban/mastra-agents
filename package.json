@@ -1,0 +1,22 @@
+{
+  "name": "mastra-agents",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "mastra dev",
+    "start": "tsx src/run.ts"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@mastra/core": "^1.88.0",
+    "dotenv": "^18.0.10",
+    "mastra": "^1.42.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
